@@ -53,7 +53,7 @@ namespace _02_NyoB_KlasseMinigolf
 
         public Speler() { }
 
-        public Speler(int ontvID, string ontvVoornaam, string ontvAchternaam)
+        public Speler(string ontvVoornaam, string ontvAchternaam)
         {
             _voornaam = ontvVoornaam;
             _achternaam = ontvAchternaam;
