@@ -34,10 +34,7 @@ namespace _02_NyoB_KlasseMinigolf
         /// <returns></returns>
         public string Allegegevens()
         {
-            string antwoord = $"Speler: {VolledigeNaam()} {Environment.NewLine}";
-            antwoord += $"       aantal slagen: {_totaalSlagen}";
-
-            return antwoord;
+            return $"Speler: {VolledigeNaam()} aantal slagen : {_totaalSlagen} {Environment.NewLine}";
         }
 
         /// <summary>

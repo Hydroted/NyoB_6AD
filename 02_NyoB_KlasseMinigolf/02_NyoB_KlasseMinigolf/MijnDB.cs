@@ -10,7 +10,7 @@ namespace _02_NyoB_KlasseMinigolf
     public class MijnDB
     {
         // Velden
-        static String _mijnPad = @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=\C:\\Users\\Gebruiker\\OneDrive - Oscar Romerocollege\\Bureaublad\\school 26-27\\Informatica\\Minigolf.accdb\";
+        static String _mijnPad = @"Provider = Microsoft.ACE.OLEDB.12.0; Data Source = C:\Users\Gebruiker\OneDrive - Oscar Romerocollege\Bureaublad\school 26-27\Informatica\Minigolf.accdb";
         OleDbConnection _mijnConnectie = new OleDbConnection(_mijnPad);
 
         // Methode

@@ -187,7 +187,7 @@ namespace _03_TomA_Minigolf
         private void btnAanp_Click(object sender, EventArgs e)
         {
             Uiterlijk("Aanpassen");
-           
+            VulCmb();
         }
 
         private void btnVerw_Click(object sender, EventArgs e)
@@ -199,7 +199,7 @@ namespace _03_TomA_Minigolf
         private void btnStart_Click(object sender, EventArgs e)
         {
             Uiterlijk("Startspel");
-
+            txtToon.Text = Program.ToonGegevens();
         }
 
         private void btnNieuwSpel_Click(object sender, EventArgs e)
